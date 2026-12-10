@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "dota2mc",
+  "version": "${version}",
+  "name": "Dota 2 PvP Mod",
+  "description": "Dota 2 Heroes, Abilities and Items for Minecraft PvP maps.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.dota2mc.Dota2Mod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
